@@ -1,4 +1,3 @@
-# Overview
 Projects might require event-driven functionalities. Gonity comes with a very straightforward solution.
 
 ```c#
