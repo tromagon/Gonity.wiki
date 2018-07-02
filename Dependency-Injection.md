@@ -8,7 +8,7 @@ If you are not familiar with this concept please refer to the following articles
 [Inversion of Control Containers and the Dependency Injection pattern](https://www.martinfowler.com/articles/injection.html)
 
 # Getting Started
-The very first thing is to declare an Injector object that will hold all the dependencies for the project.
+The very first thing is to declare an Injector object that will hold all the dependencies for the game.
 
 Here is a typical way to use injection in your project:
 
