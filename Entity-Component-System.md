@@ -236,6 +236,3 @@ private void OnOwnerRemoved(Entity entity)
 
 ```
 If a ECSComponentList or ECSComponentMap is removed from an entity, all callbacks are cleared automatically internally.
-
-
-# Readings
