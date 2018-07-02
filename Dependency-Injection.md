@@ -2,7 +2,9 @@
 Dependency Injection is a great way to realise the Single Responsibility Principle, and to manage dependencies between objects. The purpose of this page is not about explaining why you should use Dependency Injection in your project but more about how to use this current implementation of it.
 
 If you are not familiar with the concept please refer to the following articles:
+
 [Dependency injection - Wikipedia](https://en.wikipedia.org/wiki/Dependency_injection)
+
 [Inversion of Control Containers and the Dependency Injection pattern](https://www.martinfowler.com/articles/injection.html)
 
 # Getting Started
