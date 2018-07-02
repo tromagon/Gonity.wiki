@@ -20,7 +20,23 @@ Developing this version was done with several concepts in mind listed as followe
 * Entities are not Unity GameObject.
 
 # Getting Started
-The first thing is to declare an EntityDatabase that will hold all references to the Entities in the game.
+In a nutshell, all Entities are stored and accessed through an EntityDatabase object, then Components can get added, removed or accessed to Entities. Systems then holds the logic and are in charge of querying entities by Components, or by Tag (Enum) and modify their properties.
+
+```c#
+public class Example 
+{
+	public Example() 
+	{
+		EntityDatabase entityDatabase = new EntityDatabase();
+		Entity myEntity = entityDatabase.CreateEntity();
+		
+		
+	}
+}
+
+
+
+```
 
 
 # Examples
