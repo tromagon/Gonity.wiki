@@ -18,6 +18,7 @@ Developing this version was done with several concepts in mind listed as followe
 * Systems should not be tied to specific components at compile time.
 * Components are not Monobehaviour but can hold reference to them.
 * Entities are not Unity GameObject.
+* Systems should not hold any variable representing the state of the game, Components do.
 
 # Getting Started
 In a nutshell, all Entities are stored and accessed through an EntityDatabase object, then Components can get added, removed or accessed from Entities. Systems then holds business logic and are in charge of querying the database Components or Entities by Component type. Systems gets added to a SystemMap object that will call their ``Update`` or ``LateUpdate`` function to get running.
