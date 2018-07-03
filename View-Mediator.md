@@ -1,7 +1,7 @@
 # Overview
 Gonity comes with several tools to realise View Mediator pattern in your project. This is particularly useful for implementing user interfaces. 
 
-A View can be defined as an object that represents and contain visual elements to display on screen (Buttons, Images, Text, ...). A View in general doesn't contain any logic.
+A View can be defined as an object that represents and contain visual elements to display on screen (Buttons, Images, Text, ...).
 
 A Mediator is an object that gets automatically created when the view is instantiated. Mediator subscribes to elements in the View, and controls its elements. It also contains all its business logic, and is in charge of communicating with the rest of the application.
 
