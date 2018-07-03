@@ -12,6 +12,6 @@
 
 [[Sequence]]
 
-[[StateMachine]]
+[[State Machine]]
 
 [[Utilities]]
