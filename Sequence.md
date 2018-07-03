@@ -33,7 +33,7 @@ public class SequenceExample
         _eventDispatcher.Dispatch(SequenceEvent.Initialized);
     }
 
-    private void OnInitialized(Enum eventId)
+    private void OnInitialized()
     {
         // instructions
     }
@@ -42,7 +42,7 @@ public class SequenceExample
     {
     }
 
-    private void OnGameStarted(Enum eventId, int someParam)
+    private void OnGameStarted(int someParam)
     {
     }
 }
