@@ -21,7 +21,7 @@ Developing this version was done with several concepts in mind listed as followe
 * Systems should not hold any variable representing the state of the game, Components do.
 
 # Getting Started
-In a nutshell, all Entities are stored and accessed through an EntityDatabase object, then Components can get added, removed or accessed from Entities. Systems then holds business logic and are in charge of querying the database Components or Entities by Component type. Systems gets added to a SystemMap object that will call their ``Update`` or ``LateUpdate`` function to get running.
+In a nutshell, all Entities are stored and accessed through an EntityDatabase object, then Components can get added, removed or accessed from Entities. Systems then hold business logic and are in charge of querying the database Components or Entities by Component type. Systems get added to a SystemMap object that will call their ``Update`` or ``LateUpdate`` function to get running.
 
 Here is a basic structured example:
 
@@ -102,7 +102,7 @@ SomeComponent someComponent = someComponentList[i];
 someComponent.entity.AddComponent<AnotherComponent>();
 ```
 
-Entities simply gets destroyed using entityDatabase.DestroyEntity(entity). All components owned by this entity are automatically removed. 
+Entities simply get destroyed using entityDatabase.DestroyEntity(entity). All components owned by this entity are automatically removed. 
 
 Note: When iterating through a ListReadOnly of components or entities, and calling ``DestroyEntity`` or ``RemoveComponent`` it is important to keep the integrity of the iteration intact by iterating in reverse from the end of the list.
 
@@ -199,9 +199,9 @@ public class ProjectileComponent : ECSComponentMap
 
 ```
 
-When a reference entity gets destroyed, ECSComponentList and ECSComponentMap gets automatically updated accordingly by removing their own reference in their respective list. There's no need to remove references manually when this occurs.
+When a reference entity gets destroyed, ECSComponentList and ECSComponentMap automatically get updated accordingly by removing their own reference in their respective list. There's no need to remove references manually when this occurs.
 
-On the top of this it is possible to listen through callbacks when an entity has been added or removed:
+On top of this it is possible to listen through callbacks when an entity has been added or removed:
 
 ```c#
 InventoryComponentList inventoryComponentList = entity.AddComponent<InventoryComponentList>();
