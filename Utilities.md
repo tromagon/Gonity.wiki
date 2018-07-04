@@ -1,7 +1,7 @@
 There are several utilities that are currently used internally in Gonity with the tools described in this wiki. These tools can also be used within your project.
 
 # Delegate Handler
-Delegate Handlers are useful to notify its user of a particular change within a class, through the use of callbacks. For instance, in the ECS when an Entity gets destroyed, if this entity is referenced within a ECSComponentList or a  ECSComponentMap, they automatically get notified through the use of `onDestroy` DelegateHandler.
+Delegate Handlers are useful to notify its users of a particular change within a class, through the use of callbacks. For instance, in the ECS when an Entity gets destroyed, if this entity is referenced within a ECSComponentList or a  ECSComponentMap, they automatically get notified through the use of `onDestroy` DelegateHandler.
 
 ```c#
 public sealed class Entity : IEntityProfiled, IEntityCallbacks
@@ -49,7 +49,7 @@ public abstract class ECSComponentList : ECSComponent, IEntityCollection
     }    
 }
 ```
-Any number of method can be added or removed from a Delegate Handler, you can use this feature to your advantage.
+Any number of methods can be added or removed from a Delegate Handler, you can use this feature to your advantage.
 
 # Property
 
@@ -72,7 +72,7 @@ void OnCashChanged()
 }
 
 ```
-Sometimes you might want to pass some parameters in the callback method to do so you need to prepare an anonymous C# delegate instead. However, when it's time to unsubscribe from the property, it is necessary to store the DelegateCall object created when registering the callback.
+Sometimes you might want to pass some parameters in the callback method. To do so you need to prepare an anonymous C# delegate instead. However, when it's time to unsubscribe from the property, it is necessary to store the DelegateCall object created when registering the callback.
 
 ```c#
 DelegateCall cashChangedDelegate = walletModel.cash.onChanged.Add(delegate { OnCashChanged("You gained ") });
