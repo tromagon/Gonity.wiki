@@ -39,7 +39,7 @@ public enum Event
 }
 ```
 
-A callback with up to three different parameters can be registered. If more than three is needed, it would be wise to reevaluate the structure of the game and use instead one object as parameter that contains all needed variables.
+A callback with up to three different parameters can be registered. If more than three are needed, it would be wise to reevaluate the structure of the game and instead use one object as parameter that contains all needed variables.
 
 Events can be useful in the context of [View Mediator](https://github.com/tromagon/gonity/wiki/View-Mediator). When a view gets opened, a mediator can subscribe to an injected EventDispatcher for particular events, and can also dispatch events when required.
 
